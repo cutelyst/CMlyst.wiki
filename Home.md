@@ -45,3 +45,8 @@ http://localhost:3000/.admin.
  * http://localhost:3000/.feed RSS feed
  * http://localhost:3000/.author/slug Author page
  
+## COMMUNITY
+
+The Cutelyst project IRC channel is [#cutelyst](http://webchat.freenode.net/?channels=%23cutelyst) on freenode.
+
+Or you can use the [Mailing List](https://groups.google.com/forum/#!forum/cutelyst)
