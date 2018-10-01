@@ -1,10 +1,10 @@
-# Welcome to the CMlyst wiki!
+# Welcome to the CMlyst WiKi
 CMlyst is a Content Management application built upon Cutelyst with support for Menus, Pages, Blogs and Feeds
  
  Help is welcome :)
 
 ## Dependencies
- * Cutelyst 2.0.0
+ * Cutelyst 2.0.0 or >
 
 ## Configuration
 Create an INI file like cmlyst.conf with:
