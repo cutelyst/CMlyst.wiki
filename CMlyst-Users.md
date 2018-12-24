@@ -3,4 +3,4 @@ List of most popular websites developed using CMlyst content management system. 
 | Name | Description | Status |
 |------|-------------|--------|
 | [Cutelyst](https://cutelyst.org/) | Homepage of Cutelyst web framework | online |
-| [Ceciletti](http://www.ceciletti.com.br/) | A company that develops Qt and C++ solutions for Web, Desktop, and Mobile | online |
+| [Ceciletti](http://www.ceciletti.com.br/) | A company that develops Qt and C++ solutions for web, desktop, and mobile | online |
